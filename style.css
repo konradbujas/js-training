@@ -1,0 +1,38 @@
+
+
+
+p {
+    background: rgb(240, 240, 133);
+    padding: 4px;
+}
+
+.p {
+ background: rgb(73, 73, 110);
+ display: inline-block;
+ color: white;
+ padding: 4px;
+}
+
+button {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 100%;
+
+}
+
+body {
+    background: rgb(83, 113, 129);
+}
+
+.box {
+    max-width: 300px;
+}
+
+.done {
+    
+  /* font-style: italic; */
+    text-decoration: line-through;
+    color: rgb(77, 77, 77);
+    background-color: white;
+}
